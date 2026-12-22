@@ -82,3 +82,7 @@ node --test google-scripts/Code.test.js
 ```
 
 Run the connected tests on an emulator, because they uninstall the app afterwards.
+
+## License
+
+[MIT](LICENSE)
